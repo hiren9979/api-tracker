@@ -1,0 +1,46 @@
+{
+  "name": "api-tracker-lite",
+  "version": "1.0.3",
+  "description": "A lightweight API request tracker for Express with reporting capabilities",
+  "main": "index.js",
+  "bin": {
+    "api-tracker-lite": "./cli/report.js"
+  },
+  "scripts": {
+    "test": "node test/test.js",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "api",
+    "tracking",
+    "express",
+    "middleware",
+    "monitoring",
+    "analytics",
+    "cli"
+  ],
+  "author": "Hiren Chavda",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "core/",
+    "transports/",
+    "utils/",
+    "cli/",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/api-tracker-lite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/api-tracker-lite/issues"
+  },
+  "homepage": "https://github.com/your-username/api-tracker-lite#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
